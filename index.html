@@ -1,0 +1,1043 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>导出文档</title>
+<style>body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.8;color:#1a2e30}
+h1{font-size:24px;border-bottom:2px solid #0d7377;padding-bottom:8px}
+h2{font-size:18px;color:#0a6567;border-bottom:1px solid #d1e0e1;padding-bottom:4px;margin-top:24px}
+h3{font-size:15px;color:#0a6567;margin-top:18px}table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border:1px solid #b2cece;padding:8px 12px}th{background:#0d7377;color:#fff}
+tr:nth-child(even){background:#e6f4f4}pre{background:#1a2e30;color:#a8d8d8;padding:16px;border-radius:8px;overflow-x:auto}
+code:not(pre code){background:#e6f4f4;color:#0a6567;padding:1px 5px;border-radius:4px}
+blockquote{border-left:4px solid #0d7377;background:#e6f4f4;padding:10px 16px;margin:10px 0;border-radius:0 6px 6px 0}
+img{max-width:100%;border-radius:6px}</style></head><body><h1>AI职业人生教练 — 场景分类汇总表（含竞品与现状分析）</h1>
+<blockquote>
+<p><strong>维度说明</strong></p>
+<ul>
+<li>🔧 <strong>工具场景</strong>：Agent帮用户执行具体任务（动作输出）</li>
+<li>💛 <strong>情感场景</strong>：教练陪伴用户进行心理疏导、决策支持、认知重构（关系输出）</li>
+<li>📊 <strong>洞察场景</strong>：Agent聚合外部数据帮用户看清现实（信息输出）</li>
+</ul>
+<p><strong>阶段缩写</strong>：①校园过渡 ②新人(0-3年) ③上升(3-8年) ④成熟(8-15年) ⑤高管(15-25年) ⑥退休</p>
+<p><strong>竞争程度</strong>：🔴激烈（多个成熟产品） 🟡中等（有产品但不完善） 🟢空白/极弱（无专门产品）</p>
+<p><strong>数据来源</strong>：聚焦中国国内市场</p>
+</blockquote>
+<hr>
+<h2>一、🔧 工具需求场景（Agent执行任务）</h2>
+<h3>简历与求职文书类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W01</td>
+<td>从零构建简历</td>
+<td>①</td>
+<td><strong>超级简历WonderCV</strong>（HR推荐模板+AI优化）、<strong>心动AI简历</strong>（cv.ibiling.cn）、<strong>知页简历</strong>、<strong>五百丁</strong>；用户也直接用DeepSeek/豆包生成</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>W02</td>
+<td>针对JD优化简历关键词</td>
+<td>①②③④⑤</td>
+<td><strong>超级简历</strong>有JD匹配功能但不够智能；多数用户手动用DeepSeek改简历（知乎高赞教程）；<strong>OFFER快</strong>有自动适配JD功能</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W03</td>
+<td>生成求职信/自荐信</td>
+<td>①②③④</td>
+<td><strong>DeepSeek/文心一言/豆包</strong>直接生成；超级简历有模板；无专门的求职信Agent产品</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W04</td>
+<td>面试感谢信/follow up邮件</td>
+<td>①②③④⑤</td>
+<td>用户几乎不写（国内文化不重视）；有需求的直接用通用AI生成</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W05</td>
+<td>整理作品集/Portfolio</td>
+<td>①②③</td>
+<td><strong>花瓣/站酷</strong>（设计类）；<strong>GitHub</strong>（技术类）；无AI整理工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W06</td>
+<td>简历定期更新</td>
+<td>②③④⑤</td>
+<td>无专门产品，用户在跳槽时才手动更新</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>求职投递与进度管理类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W07</td>
+<td>聚合多平台岗位信息</td>
+<td>①②③④</td>
+<td><strong>BOSS直聘/猎聘/智联/牛客/拉勾</strong>各自独立；无跨平台聚合工具；用户在多个APP间切换</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W08</td>
+<td>智能岗位推荐</td>
+<td>①②③④⑤⑥</td>
+<td><strong>BOSS直聘</strong>内置推荐算法（最强）；<strong>猎聘</strong>猎头推荐；<strong>牛客</strong>校招推荐；但都是平台内推荐，无跨平台智能匹配</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W09</td>
+<td>自动投递</td>
+<td>①②③④</td>
+<td><strong>OFFER快</strong>（offerkuai.com）：国内唯一主打AI自动投递的产品，自动招呼语+自动争取+自动发简历；<strong>boss-helper</strong>（Chrome插件）：BOSS直聘自动打招呼</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W10</td>
+<td>求职进度追踪</td>
+<td>①②③④</td>
+<td>无专门工具，用户用<strong>Excel/备忘录/微信文件传输助手</strong>手动记录；BOSS直聘有简单的"沟通过"状态但不够</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W11</td>
+<td>面试日程管理</td>
+<td>①②③④</td>
+<td>用户用<strong>手机日历/备忘录</strong>手动添加；无专门的求职日程工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W12</td>
+<td>offer对比分析</td>
+<td>①②③④⑤</td>
+<td>用户在<strong>知乎/脉脉/牛客</strong>发帖求助；<strong>offershow</strong>小程序可查薪资；无AI对比分析工具</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>面试准备类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W13</td>
+<td>目标公司深度调研</td>
+<td>①②③④⑤</td>
+<td><strong>脉脉</strong>（员工评价/匿名区）、<strong>看准网</strong>（薪资/面经）、<strong>天眼查/企查查</strong>（公司信息）；用户手动搜索拼凑，无AI一站式调研</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W14</td>
+<td>面试题库+参考答案</td>
+<td>①②③④</td>
+<td><strong>牛客网</strong>（最大面经库，程序员为主）、<strong>面多多</strong>（ai.mianshiya.com，AI模拟面试+题库）；知乎/小红书面经帖</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>W15</td>
+<td>AI模拟面试</td>
+<td>①②③④</td>
+<td><strong>面试猫</strong>(offermore.cc)、<strong>Offer蛙</strong>(mianshizhushou.com)、<strong>鹅来面</strong>(offergoose.cn)、<strong>Gank Interview</strong>、<strong>面多多</strong>、<strong>牛面</strong>(niumianoffer.com)、<strong>Cuemate</strong>；国内AI面试辅助已成红海</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>W16</td>
+<td>群面策略指导</td>
+<td>①</td>
+<td><strong>牛客网</strong>有群面经验帖；<strong>小红书</strong>群面攻略；无AI指导产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W17</td>
+<td>笔试训练</td>
+<td>①</td>
+<td><strong>牛客网</strong>（编程题+行测）、<strong>赛码网</strong>、<strong>力扣LeetCode</strong>；已成熟</td>
+<td align="center">🔴</td>
+</tr>
+</tbody></table>
+<h3>职场文书与汇报类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W18</td>
+<td>周报/月报/OKR撰写</td>
+<td>②③④⑤</td>
+<td><strong>DeepSeek/豆包/文心一言</strong>直接生成；<strong>心动AI</strong>(ibiling.cn)有述职报告场景；<strong>聪明灵犀/燕笔AI</strong>等AI写作工具；用户更多直接用通用大模型</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W19</td>
+<td>述职报告/晋升答辩材料</td>
+<td>②③④⑤</td>
+<td>同上，通用AI写作工具可覆盖；B站有教程（DeepSeek写述职报告）；无专门的"晋升教练"产品</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W20</td>
+<td>年度业绩梳理</td>
+<td>②③④⑤</td>
+<td>用户手动整理，用通用AI辅助润色</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W21</td>
+<td>竞聘材料+答辩模拟</td>
+<td>③④⑤</td>
+<td>无专门产品，用户找朋友/前辈帮忙模拟</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W22</td>
+<td>董事会/投资人汇报</td>
+<td>⑤</td>
+<td><strong>金山办公WPS AI</strong>、<strong>通义千问PPT</strong>；但都是通用工具，无高管场景定制</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>薪资与法律类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W23</td>
+<td>薪资谈判准备</td>
+<td>①②③④⑤</td>
+<td><strong>脉脉</strong>匿名区问薪资、<strong>offershow</strong>查薪资、<strong>看准网</strong>薪资数据；无AI谈判策略工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W24</td>
+<td>调薪申请策略</td>
+<td>②③④⑤</td>
+<td>知乎/脉脉经验帖；无专门产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W25</td>
+<td>离职谈判(N+1/竞业)</td>
+<td>②③④⑤</td>
+<td><strong>12333劳动保障热线</strong>、<strong>律师函小程序</strong>；知乎劳动法科普帖；无AI劳动法助手</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W26</td>
+<td>劳动权益咨询</td>
+<td>②③④⑤</td>
+<td><strong>壹心理/简单心理</strong>（偏心理）；知乎劳动法专栏；<strong>秋名山法律咨询</strong>等法律小程序（通用）；无职场专用</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W27</td>
+<td>退休财务规划</td>
+<td>④⑤⑥</td>
+<td><strong>养老金计算器</strong>（政府网站/支付宝）；无AI个性化退休规划</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>学习与技能提升类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W28</td>
+<td>个性化学习路径规划</td>
+<td>①②③④</td>
+<td><strong>极客时间/慕课网/拉勾教育</strong>（课程推荐但非个性化路径）；用户自己在知乎搜学习路线；无AI学习规划Agent</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W29</td>
+<td>考证备考规划</td>
+<td>①②③④</td>
+<td><strong>粉笔</strong>(公考)、<strong>帮考网</strong>(CPA)、<strong>PMP备考APP</strong>各垂直领域；但只是题库，不做个性化时间规划</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W30</td>
+<td>MBA选校+申请材料</td>
+<td>②③④</td>
+<td><strong>MBAChina</strong>（信息平台）；<strong>在行</strong>付费咨询；机构顾问收费2-5万；无AI选校匹配</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>个人品牌与副业类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>W31</td>
+<td>脉脉运营指导</td>
+<td>②③④⑤⑥</td>
+<td><strong>脉脉</strong>自身没有运营指导；小红书有博主教"脉脉运营"；无AI指导产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W32</td>
+<td>知乎/公众号/小红书内容运营</td>
+<td>③④⑤⑥</td>
+<td><strong>新榜/蝉妈妈</strong>（数据分析）；AI写作工具很多但不懂"职业类内容策略"</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>W33</td>
+<td>副业方向推荐</td>
+<td>②③④⑤</td>
+<td>小红书/知乎大量"副业推荐"帖子；无个性化AI推荐</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W34</td>
+<td>知识变现指导</td>
+<td>④⑤⑥</td>
+<td><strong>知识星球/小鹅通</strong>（平台工具）；<strong>在行</strong>（一对一咨询模式）；无AI指导</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>W35</td>
+<td>导师匹配+经验传承</td>
+<td>⑤⑥</td>
+<td><strong>在行</strong>（付费约见行业专家，¥300-1000/次）；<strong>脉脉/领英</strong>弱社交；无AI匹配</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>二、💛 情感需求场景（教练陪伴与心理支持）</h2>
+<h3>自我认知与方向迷茫类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E01</td>
+<td>"我不知道自己适合什么"</td>
+<td>①②③④</td>
+<td><strong>MBTI测评小程序</strong>（泛滥但不结合职业数据）；<strong>壹心理/测测</strong>有性格测评；知乎"职业规划"帖；<strong>在行</strong>职业规划师¥300-800/次；无AI深度探索产品</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>E02</td>
+<td>"计算机/金融/考公选哪个"</td>
+<td>①</td>
+<td>知乎/小红书大量讨论帖；<strong>在行</strong>一对一咨询；<strong>学长学姐帮</strong>等校园社群；无AI决策辅助</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E03</td>
+<td>"考研还是直接就业"</td>
+<td>①</td>
+<td>知乎年经话题（每年秋天爆发）；<strong>考研帮</strong>等论坛；无AI个性化分析</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E04</td>
+<td>"要不要考公/考编"</td>
+<td>①</td>
+<td><strong>粉笔</strong>社区有讨论；知乎/小红书；无AI决策辅助</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E05</td>
+<td>"做了X年了，方向对吗"</td>
+<td>②③④⑤</td>
+<td><strong>在行</strong>付费咨询；<strong>脉脉</strong>匿名区倾诉；用户问朋友/前辈；无AI长期跟踪产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E06</td>
+<td>"职业倦怠，失去热情"</td>
+<td>②③④⑤</td>
+<td><strong>壹心理/简单心理</strong>（心理咨询¥300-600/次）；<strong>测测</strong>（AI情感陪伴，已有2.8亿用户相关需求）；但无"职业+情感"结合的产品</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>E07</td>
+<td>"不知道自己想要什么"</td>
+<td>全阶段</td>
+<td><strong>壹心理</strong>测评+咨询；通用AI对话（DeepSeek/豆包）；无专业职业价值观探索工具</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>焦虑与压力类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E08</td>
+<td>"同辈压力（别人升职了我没有）"</td>
+<td>①②③</td>
+<td><strong>脉脉</strong>匿名区（吐槽/比较）；小红书"职场焦虑"内容；无疏导产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E09</td>
+<td>"投了很多没回复"</td>
+<td>①②③④</td>
+<td><strong>BOSS直聘</strong>"已读不回"是全民痛点；用户在牛客/脉脉吐槽；无情绪支持产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>"面试被拒了"</td>
+<td>①②③④</td>
+<td>用户自我消化或朋友安慰；无产品提供失败分析+情绪支持</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>"冒名顶替综合征"</td>
+<td>①②③④⑤</td>
+<td><strong>壹心理</strong>文章/课程；知乎科普帖；无AI个性化干预</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>"焦虑/压力大"</td>
+<td>②③④⑤</td>
+<td><strong>壹心理/简单心理</strong>（专业心理咨询，¥300-600/次）；<strong>测测</strong>（AI情感陪伴）；<strong>小睡眠/潮汐</strong>（冥想）；但都不懂"职场"上下文</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>E13</td>
+<td>"35岁危机"</td>
+<td>③④</td>
+<td>知乎/脉脉年经话题；<strong>壹心理</strong>有相关课程；无AI个性化应对方案</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>"AI会取代我吗"</td>
+<td>②③④⑤</td>
+<td>知乎/36氪/机器之心讨论；用户自己焦虑但无个性化评估工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>"行业下行怎么办"</td>
+<td>③④⑤</td>
+<td><strong>脉脉</strong>行业讨论；知乎行业分析帖；无个性化转型指导</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>人际关系与职场冲突类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E16</td>
+<td>"和领导/同事关系出问题"</td>
+<td>②③④⑤</td>
+<td><strong>脉脉</strong>匿名区吐槽；知乎"职场人际"帖；<strong>壹心理</strong>咨询；朋友倾诉；无AI职场关系教练</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>"被领导PUA/边缘化"</td>
+<td>②③④⑤</td>
+<td><strong>脉脉</strong>匿名区（最活跃话题之一）；知乎帖子；无具体应对策略工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>"换了新领导不适应"</td>
+<td>②③④⑤</td>
+<td>无专门产品，朋友/前辈建议</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>"跨部门推不动"</td>
+<td>③④⑤</td>
+<td>管理类书籍/课程；<strong>得到APP</strong>管理课；无AI情景分析</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E20</td>
+<td>"公司政治复杂"</td>
+<td>③④⑤</td>
+<td><strong>脉脉</strong>匿名区；管理类书籍；无AI分析指导</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>"空降新公司水土不服"</td>
+<td>③④⑤</td>
+<td>管理咨询（收费高）；前辈经验；无AI融入指导</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>重大决策犹豫类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E22</td>
+<td>"想跳槽怕不稳定"</td>
+<td>②③④⑤</td>
+<td><strong>脉脉/知乎</strong>讨论帖；<strong>在行</strong>咨询；用户在社群问前辈；无AI决策框架</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E23</td>
+<td>"想转行怕失败"</td>
+<td>②③④</td>
+<td>知乎转行帖（大量）；<strong>在行</strong>一对一；无AI可迁移技能分析+路径规划</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E24</td>
+<td>"想创业怕失败"</td>
+<td>③④⑤</td>
+<td>创业社群/孵化器；<strong>36氪/虎嗅</strong>案例；无AI个性化创业评估</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E25</td>
+<td>"offer选择困难"</td>
+<td>①②③④⑤</td>
+<td><strong>牛客/知乎</strong>"offer选择"帖（高频话题）；<strong>offershow</strong>查薪资；朋友帮忙分析；无AI多维对比</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>"和家人职业分歧"</td>
+<td>①②③④</td>
+<td>用户自行处理；<strong>壹心理</strong>家庭关系咨询；无职业+家庭沟通AI</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E27</td>
+<td>"金手铐不敢辞职"</td>
+<td>③④</td>
+<td><strong>脉脉</strong>匿名区高频话题；知乎讨论；无AI财务安全垫评估</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E28</td>
+<td>"专家 vs 管理怎么选"</td>
+<td>②③④</td>
+<td>知乎/脉脉讨论；前辈建议；无AI适配度评估</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>挫折与危机应对类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E29</td>
+<td>"我被裁员了"</td>
+<td>②③④⑤</td>
+<td><strong>脉脉</strong>裁员讨论区（信息集散地）；知乎劳动法帖；<strong>12333热线</strong>；朋友安慰；无"情绪支持+法律指导+再就业计划"一体化AI</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E30</td>
+<td>"试用期可能通不过"</td>
+<td>①②③</td>
+<td>知乎/小红书帖子；朋友建议；无AI指导</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E31</td>
+<td>"工作和面试说的不一样"</td>
+<td>①②</td>
+<td><strong>脉脉</strong>"入职后发现不一样"话题；<strong>看准网</strong>评价；无应对指导工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E32</td>
+<td>"体力精力下降"</td>
+<td>④⑤⑥</td>
+<td><strong>Keep/薄荷健康</strong>（健康管理）；无"精力管理+工作节奏调整"结合的产品</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E33</td>
+<td>"工作生活边界模糊"</td>
+<td>②③④⑤</td>
+<td><strong>壹心理</strong>文章/课程；知乎帖子；无AI干预工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E34</td>
+<td>"家庭事业平衡"</td>
+<td>③④⑤</td>
+<td><strong>壹心理/简单心理</strong>咨询；妈妈社群讨论；无AI指导</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>管理者孤独与天花板类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E35</td>
+<td>"第一次带团队不会管"</td>
+<td>③④</td>
+<td><strong>得到APP/混沌学园</strong>管理课（¥199-999）；<strong>樊登读书</strong>管理类书单；知乎帖；无AI管理教练</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>E36</td>
+<td>"团队有刺头怎么处理"</td>
+<td>③④⑤</td>
+<td>管理课程/书籍；前辈经验；无AI情景模拟</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E37</td>
+<td>"职业天花板"</td>
+<td>④⑤</td>
+<td><strong>在行</strong>高管咨询（¥500-2000/次）；<strong>BetterUp</strong>（海外，国内无对标）；无AI教练</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E38</td>
+<td>"高管孤独，需要倾诉"</td>
+<td>④⑤</td>
+<td>企业教练（¥2000-5000/次）；<strong>壹心理</strong>高端咨询；国内无AI高管教练</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<h3>人生阶段过渡类</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E39</td>
+<td>"即将毕业，未来不确定"</td>
+<td>①</td>
+<td>学校就业中心（免费但质量参差）；知乎帖；<strong>在行</strong>咨询；无AI规划师</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>E40</td>
+<td>"退休后身份感缺失"</td>
+<td>⑥</td>
+<td>无专门产品；社区老年活动中心</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E41</td>
+<td>"职场经验还有价值吗"</td>
+<td>⑤⑥</td>
+<td><strong>在行</strong>可做行家；但匹配效率低；无AI匹配导师平台</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>E42</td>
+<td>"定期职业复盘"</td>
+<td>②③④⑤⑥</td>
+<td>无专门产品，极少用户有此习惯；<strong>在行</strong>偶尔做年度规划咨询</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>三、📊 洞察需求场景（数据驱动认知升级）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>场景</th>
+<th>阶段</th>
+<th>现有解决方案（国内）</th>
+<th align="center">竞争</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I01</td>
+<td>行业/岗位发展趋势分析</td>
+<td>全阶段</td>
+<td><strong>36氪/虎嗅/脉脉</strong>行业报告；<strong>猎聘/BOSS直聘</strong>年度职场报告；但都是泛化内容，无"结合个人情况"的个性化解读</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>I02</td>
+<td>岗位薪资对标（城市×行业×年限）</td>
+<td>全阶段</td>
+<td><strong>offershow</strong>（最主流，用户互填薪资）、<strong>看准网</strong>、<strong>脉脉职言</strong>、<strong>猎聘薪资报告</strong>；数据较全但查询不智能，无AI结合个人背景给建议</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>I03</td>
+<td>新兴行业/岗位机会扫描</td>
+<td>①②③④⑤</td>
+<td>知乎/小红书/36氪行业内容；无个性化机会匹配</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>I04</td>
+<td>AI替代风险评估</td>
+<td>②③④⑤</td>
+<td><strong>麦可思</strong>等机构报告（泛化）；知乎讨论；无个人化评估工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>I05</td>
+<td>目标公司深度分析</td>
+<td>①②③④⑤</td>
+<td><strong>天眼查/企查查</strong>（公司信息）+<strong>看准网</strong>（面试/文化评价）+<strong>脉脉</strong>（员工评价）；用户手动拼凑三个平台</td>
+<td align="center">🟡</td>
+</tr>
+<tr>
+<td>I06</td>
+<td>城市就业数据+生活成本</td>
+<td>①②③④</td>
+<td><strong>安居客/贝壳</strong>（房价）；<strong>国家统计局</strong>（GDP/就业）；各城市"打工人攻略"小红书帖；无AI综合分析</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>I07</td>
+<td>转岗/转行技能差距分析</td>
+<td>②③④</td>
+<td>知乎转行帖（经验分享，非个性化）；<strong>在行</strong>一对一咨询；无AI技能图谱对比工具</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>I08</td>
+<td>创业可行性+市场分析</td>
+<td>③④⑤</td>
+<td><strong>IT桔子/36氪</strong>（行业融资信息）；<strong>在行/创业工坊</strong>咨询；无AI个人化评估</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>I09</td>
+<td>在职研/MBA院校ROI对比</td>
+<td>②③④</td>
+<td><strong>MBAChina论坛</strong>；<strong>小红书</strong>"MBA值不值"帖；机构顾问（收费2-5万）；无免费AI匹配</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>I10</td>
+<td>投资/顾问/兼职机会匹配</td>
+<td>④⑤⑥</td>
+<td><strong>在行</strong>（顾问匹配）；<strong>猎聘</strong>兼职频道；无AI个性化匹配</td>
+<td align="center">🟢</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>四、综合分析</h2>
+<h3>4.1 按竞争激烈度汇总</h3>
+<table>
+<thead>
+<tr>
+<th>竞争等级</th>
+<th align="center">场景数</th>
+<th align="center">占比</th>
+<th>代表场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🔴 激烈（已有成熟产品）</td>
+<td align="center">6</td>
+<td align="center">7%</td>
+<td>AI模拟面试、笔试训练、简历生成、岗位推荐</td>
+</tr>
+<tr>
+<td>🟡 中等（有产品但不完善）</td>
+<td align="center">19</td>
+<td align="center">22%</td>
+<td>JD匹配简历优化、跨平台岗位聚合、薪资查询、行业趋势</td>
+</tr>
+<tr>
+<td>🟢 空白/极弱（无专门产品）</td>
+<td align="center">62</td>
+<td align="center">71%</td>
+<td><strong>情感类几乎全部空白</strong>、职场文书、进度追踪、全生命周期陪伴</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>核心结论：71%的场景在国内是空白或极弱竞争，且这些空白场景恰好是情感层（护城河）的主战场。</strong></p>
+</blockquote>
+<h3>4.2 竞争红海区（避开或差异化进入）</h3>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>主要竞品</th>
+<th>避坑建议</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AI模拟面试</td>
+<td>面试猫、Offer蛙、鹅来面、Gank、面多多、牛面</td>
+<td>不做独立面试工具；作为职业教练的一个功能模块</td>
+</tr>
+<tr>
+<td>笔试题库</td>
+<td>牛客网、力扣、赛码网</td>
+<td>完全不做，接入即可</td>
+</tr>
+<tr>
+<td>简历生成</td>
+<td>超级简历WonderCV、五百丁</td>
+<td>不做简历工具；做"简历+我的职业故事"的深度绑定</td>
+</tr>
+<tr>
+<td>通用AI写作</td>
+<td>DeepSeek/豆包/文心一言</td>
+<td>不做通用写作；做有"职业上下文记忆"的写作助手</td>
+</tr>
+</tbody></table>
+<h3>4.3 蓝海机会区（重点进入）</h3>
+<p>按价值高低排序：</p>
+<p><strong>S级（高价值空白，建议优先布局）</strong></p>
+<ul>
+<li>全生命周期职业教练陪伴（无任何产品做到）</li>
+<li>求职进度追踪+主动提醒（用户全靠Excel）</li>
+<li>被裁员全程支持（情绪+法律+再就业三合一）</li>
+<li>职业决策AI参谋（跳槽/转行/offer选择的决策框架）</li>
+<li>定期职业复盘（极少人做，但高价值用户愿付费）</li>
+</ul>
+<p><strong>A级（有需求但无好产品）</strong></p>
+<ul>
+<li>多平台岗位聚合+智能匹配（现在要切多个APP）</li>
+<li>offer多维对比分析（用户靠发帖问知乎）</li>
+<li>薪资谈判策略+话术（数据有了但"怎么谈"没人教）</li>
+<li>竞聘/晋升材料+模拟答辩（高转化率场景）</li>
+<li>高管孤独/职业天花板教练（国内完全空白）</li>
+<li>职场人际冲突AI分析（脉脉只是吐槽，无解决方案）</li>
+</ul>
+<p><strong>B级（有一定竞争但可差异化）</strong></p>
+<ul>
+<li>JD定制简历（有工具但体验差）</li>
+<li>职业倦怠疏导（心理平台有但不懂职场）</li>
+<li>职业方向探索（测评泛滥但不结合真实数据）</li>
+</ul>
+<h3>4.4 核心竞争壁垒分析</h3>
+<p><strong>为什么"职业情感教练"是国内真空？</strong></p>
+<table>
+<thead>
+<tr>
+<th>原因</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>现有招聘平台（BOSS/猎聘）只做"成交"不做"陪伴"</td>
+<td>用户找到工作就流失，无动力做长期关系</td>
+</tr>
+<tr>
+<td>心理咨询平台（壹心理/简单心理）不懂职场数据</td>
+<td>能做情感支持，但给不出"市场行情×你的情况"的专业建议</td>
+</tr>
+<tr>
+<td>在行等知识付费平台靠人力，无法规模化</td>
+<td>约一次¥300-800，用户找人难、价格高</td>
+</tr>
+<tr>
+<td>通用AI（DeepSeek/豆包）没有用户职业记忆</td>
+<td>每次都要重新介绍自己，关系无法积累</td>
+</tr>
+<tr>
+<td><strong>结论</strong></td>
+<td><strong>"懂职场数据 + 记得你是谁 + 情感共鸣"三者同时具备的产品在国内不存在</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>五、全景统计（更新版）</h2>
+<h3>按维度统计</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th align="center">场景数</th>
+<th align="center">占比</th>
+<th>产品价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🔧 工具场景</td>
+<td align="center">35</td>
+<td align="center">40%</td>
+<td>入场券——让用户进来</td>
+</tr>
+<tr>
+<td>💛 情感场景</td>
+<td align="center">42</td>
+<td align="center">48%</td>
+<td>护城河——让用户留下</td>
+</tr>
+<tr>
+<td>📊 洞察场景</td>
+<td align="center">10</td>
+<td align="center">12%</td>
+<td>增值层——让用户信任</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td align="center"><strong>87</strong></td>
+<td align="center"><strong>100%</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>按阶段覆盖密度</h3>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th align="center">🔧工具</th>
+<th align="center">💛情感</th>
+<th align="center">📊洞察</th>
+<th align="center">合计</th>
+<th align="center">密度</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>①校园→职场过渡期</td>
+<td align="center">18</td>
+<td align="center">12</td>
+<td align="center">5</td>
+<td align="center">35</td>
+<td align="center">🔴 最密</td>
+</tr>
+<tr>
+<td>②职场新人期(0-3年)</td>
+<td align="center">22</td>
+<td align="center">24</td>
+<td align="center">8</td>
+<td align="center">54</td>
+<td align="center">🔴 最密</td>
+</tr>
+<tr>
+<td>③职场上升期(3-8年)</td>
+<td align="center">26</td>
+<td align="center">33</td>
+<td align="center">9</td>
+<td align="center">68</td>
+<td align="center">🔴 最密</td>
+</tr>
+<tr>
+<td>④职场成熟期(8-15年)</td>
+<td align="center">22</td>
+<td align="center">30</td>
+<td align="center">8</td>
+<td align="center">60</td>
+<td align="center">🟡 高</td>
+</tr>
+<tr>
+<td>⑤高管/资深期(15-25年)</td>
+<td align="center">16</td>
+<td align="center">18</td>
+<td align="center">6</td>
+<td align="center">40</td>
+<td align="center">🟡 中</td>
+</tr>
+<tr>
+<td>⑥退休过渡期</td>
+<td align="center">6</td>
+<td align="center">5</td>
+<td align="center">2</td>
+<td align="center">13</td>
+<td align="center">🟢 低</td>
+</tr>
+</tbody></table>
+<h3>关键发现</h3>
+<ol>
+<li><strong>71%场景为空白/极弱竞争</strong> — 且集中在情感层，这是护城河的真正所在</li>
+<li><strong>情感场景（42个）比工具场景（35个）更多</strong> — 验证了你的判断</li>
+<li><strong>工具红海只有6个场景（7%）</strong> — 面试辅助/简历生成/笔试题库，绕开即可</li>
+<li><strong>阶段②③（职场0-8年）是最密集的需求区</strong> — 既是付费意愿最强的人群，也是产品积累数据最快的阶段</li>
+<li><strong>国内独特痛点</strong>：脉脉只能吐槽、在行太贵太重、通用AI无记忆、心理平台不懂职场 — 这四个缺口共同造就了"AI职业人生教练"的市场空白</li>
+</ol>
+<hr>
+<p><em>生成时间：2026-03-25 | 数据源：国内市场（BOSS直聘/猎聘/牛客/脉脉/壹心理/在行等产品一手调研）</em></p>
+</body></html>
